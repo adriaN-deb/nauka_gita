@@ -1,6 +1,4 @@
-<?php
-
-function srednia($a, $b)
+function srednia_wazona($a, $b)
 {
-    return ($a + $b) / 2;
+    return ($a * 7 + $b * 3) / 10;
 }
